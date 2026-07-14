@@ -1,0 +1,13 @@
+<nav class="bg-white shadow-md rounded-lg p-2 border border-gray-100">
+    <ul class="flex items-center space-x-2">
+        <li class="px-4 py-2 font-bold text-gray-800 border-r border-gray-200">
+            Chopee Menu
+        </li>
+        <li>
+            <a href="{% url 'chopee:product_list' %}" class="px-4 py-2 text-sm font-medium text-gray-600 rounded-md hover:bg-gray-100 transition-colors">Product List</a>
+        </li>
+        <li>
+            <a href="{% url 'chopee:create' %}" class="px-4 py-2 text-sm font-medium text-blue-600 rounded-md hover:bg-blue-50 transition-colors">Create Product</a>
+        </li>
+    </ul>
+</nav>
